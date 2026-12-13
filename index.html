@@ -636,7 +636,7 @@ async function restore(){
  }catch(e){msg('Could not connect. Check your internet.')}
 }
 /* ---------- wiring ---------- */
-function openBoard(){$('lb').classList.add('show');loadBoard()}
+function openBoard(){$('lb').querySelector('h2').textContent='🏆 Leaderboard';$('lb').classList.add('show');loadBoard()}
 function openProfile(){refreshProfile();msg('');$('pf').classList.add('show')}
 ['lbB1','lbB2'].forEach(function(id){var b=$(id);if(b)b.onclick=openBoard});
 $('lbX').onclick=function(){$('lb').classList.remove('show')};
@@ -664,13 +664,14 @@ function lvlRow(rank,d,mine){
  r.appendChild(a);r.appendChild(b);r.appendChild(c);return r;
 }
 async function levelEnd(ev){
- var box=$('lvlBoard');if(!box)return;
  var d=ev&&ev.detail;
- if(!d){box.style.display='none';box.textContent='';return} /* lost: no popup */
- box.style.display='block';
- if(!online()){box.textContent='Leaderboard is offline.';return}
+ if(!d)return; /* lost: no popup */
+ var box=$('lbList'),me=$('lbMe'),lb=$('lb');
  var L=String(d.level);
- box.textContent='🏆 Updating level '+L+' leaderboard…';
+ lb.querySelector('h2').textContent='🏆 Level '+L+' Leaderboard';
+ me.textContent='';box.textContent='🏆 Updating…';
+ lb.classList.add('show');
+ if(!online()){box.textContent='Leaderboard is offline.';return}
  try{
   var prev=await db('/levels/'+L+'/'+pid);
   if(!prev||(prev.score|0)<(d.score|0)){
@@ -679,14 +680,12 @@ async function levelEnd(ev){
   var o=(await db('/levels/'+L,'GET',undefined,'?orderBy=%22score%22&limitToLast=50'))||{};
   var rows=Object.keys(o).map(function(k){var v=o[k];v.id=k;return v}).sort(function(a,b){return (b.score-a.score)||((a.ts||0)-(b.ts||0))});
   box.textContent='';
-  var t=document.createElement('div');t.textContent='🏆 Level '+L+' leaderboard';t.style.cssText='text-align:center;font-weight:1000;margin-bottom:4px';box.appendChild(t);
   var mine=0;rows.forEach(function(x,i){if(x.id===pid)mine=i+1});
-  rows.slice(0,5).forEach(function(x,i){box.appendChild(lvlRow(i+1,x,x.id===pid))});
-  if(mine>5)box.appendChild(lvlRow(mine,rows[mine-1],true));
-  var info=document.createElement('div');info.style.cssText='text-align:center;font-size:12px;margin-top:4px';
-  info.textContent=mine?'Your rank on level '+L+': #'+mine+' of '+rows.length:'';
-  box.appendChild(info);
- }catch(e){box.textContent='Could not load leaderboard. Check your internet.'}
+  if(!rows.length)box.textContent='No scores yet. Be the first!';
+  rows.slice(0,10).forEach(function(x,i){box.appendChild(lvlRow(i+1,x,x.id===pid))});
+  if(mine>10)box.appendChild(lvlRow(mine,rows[mine-1],true));
+  me.textContent=mine?'Your rank on level '+L+': #'+mine+' of '+rows.length+' · '+(d.score|0).toLocaleString()+' pts':'';
+ }catch(e){box.textContent='Could not load leaderboard ('+(e&&e.message?e.message:'error')+'). '+(String(e&&e.message).indexOf('401')>=0||String(e&&e.message).indexOf('403')>=0?'Please publish the Firebase rules.':'Please check your internet connection.')}
 }
 window.addEventListener('fmm-level-end',levelEnd);
 var tm=null;
