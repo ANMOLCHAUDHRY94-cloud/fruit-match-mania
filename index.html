@@ -269,13 +269,13 @@ body{display:block;min-height:100dvh;overflow-x:hidden;overflow-y:auto;-webkit-o
 .cell.jelly2{box-shadow:inset 0 0 0 3px #7c8294,0 0 0 1px #3a3f50!important}
 .cell.jelly2::before{border-color:#8b92a6cc!important}
 </style>
-</head><body><div id="scene" aria-hidden="true"></div><div id="bgPulse"></div><main class="game"><header class="top"><div class="subtitle">PA GAMING STUDIO</div><div class="title">🍓 FRUIT MATCH MANIA</div></header><button class="pill" id="setB" style="position:absolute;left:12px;top:calc(env(safe-area-inset-top) + 6px);padding:6px 12px;font-size:13px;z-index:4">⚙️</button><button class="pill" id="coinB" style="position:absolute;right:12px;top:calc(env(safe-area-inset-top) + 6px);padding:6px 12px;font-size:13px;z-index:4">🪙 <span id="coins">0</span> ➕</button><div id="tutB"><div id="tutT"></div><small id="tutS"></small><button id="tutSkip">Skip tutorial ✕</button></div><div id="finger">👆</div><section class="hud"><div class="stat"><small>LEVEL 🗺️</small><strong id="level">1</strong></div><div class="stat"><small>MOVES</small><strong id="moves">25</strong></div><div class="stat"><small>SCORE</small><strong id="score">0</strong></div><div class="stat"><small>LIVES</small><strong id="lives">❤️❤️❤️</strong></div></section><div class="goal" id="goal">🎯 Reach 1,500 points to win!</div><div class="prog"><i id="bar"></i></div><div class="board-wrap"><div class="board" id="board" aria-label="Match three fruits"></div></div><div class="boosters"><button class="bst" id="bH">🔨</button><button class="bst" id="bS">🔀</button><button class="bst" id="bM">➕</button></div><div class="bottom"><div style="display:flex;gap:6px"><button class="pill" id="restart" aria-label="Restart" style="padding:11px 14px">↻</button><button class="pill" id="mapBtn" style="padding:11px 14px">🗺️ Levels</button></div><div class="hint">4 = ⚡ · L/T = 💣 · 5 = ☀️<br>Swap specials with any fruit!</div><div style="display:flex;gap:6px"><button class="pill" id="music" aria-label="Toggle music" style="padding:11px 14px">🎵</button><button class="pill" id="sound" aria-label="Toggle sound effects" style="padding:11px 14px">🔊</button></div></div><div class="overlay show" id="intro"><div class="modal"><div class="stars">🍓🍊🍇</div><h2>Fruit Match Mania</h2><p id="introTxt"></p><button class="primary" id="play">▶ TAP TO PLAY</button><button class="pill" id="mapB1" style="display:block;margin:14px auto 0">🗺️ Levels</button><button class="pill" id="shopB1" style="display:block;margin:12px auto 0">🛒 Shop</button><button class="primary" id="daily" style="display:none;margin:14px auto 0;font-size:14px;padding:10px 16px">🎁 Daily Reward</button><button class="primary" id="dailyX" style="display:none;margin:12px auto 0;font-size:14px;padding:10px 16px">📺 Double reward</button></div></div><div class="overlay" id="overlay"><div class="modal"><div class="stars" id="stars">⭐⭐⭐</div><h2 id="modalTitle">Level Complete!</h2><div id="modalScore"></div><p id="modalText"></p><button class="primary" id="adBtn" style="display:none;margin:0 auto 12px">📺 Watch Ad: +5 Moves</button><button class="primary" id="coinBtn" style="display:none;margin:0 auto 12px">🪙 250 coins: +5 Moves</button><button class="primary" id="dblBtn" style="display:none;margin:0 auto 12px">📺 2x Coins</button><button class="primary" id="next">Next Level →</button><button class="pill" id="mapB2" style="display:block;margin:14px auto 0">🗺️ Level Map</button><button class="pill" id="shopB2" style="display:block;margin:12px auto 0">🛒 Shop</button></div></div>
+</head><body><div id="scene" aria-hidden="true"></div><div id="bgPulse"></div><main class="game"><header class="top"><div class="subtitle">PA GAMING STUDIO</div><div class="title">🍓 FRUIT MATCH MANIA</div></header><button class="pill" id="setB" style="position:absolute;left:12px;top:calc(env(safe-area-inset-top) + 6px);padding:6px 12px;font-size:13px;z-index:4">⚙️</button><button class="pill" id="coinB" style="position:absolute;right:12px;top:calc(env(safe-area-inset-top) + 6px);padding:6px 12px;font-size:13px;z-index:4">🪙 <span id="coins">0</span> ➕</button><div id="tutB"><div id="tutT"></div><small id="tutS"></small><button id="tutSkip">Skip tutorial ✕</button></div><div id="finger">👆</div><section class="hud"><div class="stat"><small>LEVEL 🗺️</small><strong id="level">1</strong></div><div class="stat"><small>MOVES</small><strong id="moves">25</strong></div><div class="stat"><small>SCORE</small><strong id="score">0</strong></div><div class="stat"><small>LIVES</small><strong id="lives">❤️❤️❤️</strong></div></section><div class="goal" id="goal">🎯 Reach 1,500 points to win!</div><div class="prog"><i id="bar"></i></div><div class="board-wrap"><div class="board" id="board" aria-label="Match three fruits"></div></div><div class="boosters"><button class="bst" id="bH">🔨</button><button class="bst" id="bS">🔀</button><button class="bst" id="bM">➕</button></div><div class="bottom"><div style="display:flex;gap:6px"><button class="pill" id="restart" aria-label="Restart" style="padding:11px 14px">↻</button><button class="pill" id="mapBtn" style="padding:11px 14px">🗺️ Levels</button></div><div class="hint">4 = ⚡ · L/T = 💣 · 5 = ☀️<br>Swap specials with any fruit!</div><div style="display:flex;gap:6px"><button class="pill" id="music" aria-label="Toggle music" style="padding:11px 14px">🎵</button><button class="pill" id="sound" aria-label="Toggle sound effects" style="padding:11px 14px">🔊</button></div></div><div class="overlay show" id="intro"><div class="modal"><div class="stars">🍓🍊🍇</div><h2>Fruit Match Mania</h2><p id="introTxt"></p><button class="primary" id="play">▶ TAP TO PLAY</button><button class="pill" id="mapB1" style="display:block;margin:14px auto 0">🗺️ Levels</button><button class="pill" id="shopB1" style="display:block;margin:12px auto 0">🛒 Shop</button><button class="pill" id="lbB1" style="display:block;margin:12px auto 0">🏆 Leaderboard</button><button class="primary" id="daily" style="display:none;margin:14px auto 0;font-size:14px;padding:10px 16px">🎁 Daily Reward</button><button class="primary" id="dailyX" style="display:none;margin:12px auto 0;font-size:14px;padding:10px 16px">📺 Double reward</button></div></div><div class="overlay" id="overlay"><div class="modal"><div class="stars" id="stars">⭐⭐⭐</div><h2 id="modalTitle">Level Complete!</h2><div id="modalScore"></div><p id="modalText"></p><button class="primary" id="adBtn" style="display:none;margin:0 auto 12px">📺 Watch Ad: +5 Moves</button><button class="primary" id="coinBtn" style="display:none;margin:0 auto 12px">🪙 250 coins: +5 Moves</button><button class="primary" id="dblBtn" style="display:none;margin:0 auto 12px">📺 2x Coins</button><button class="primary" id="next">Next Level →</button><button class="pill" id="mapB2" style="display:block;margin:14px auto 0">🗺️ Level Map</button><button class="pill" id="shopB2" style="display:block;margin:12px auto 0">🛒 Shop</button><button class="pill" id="lbB2" style="display:block;margin:12px auto 0">🏆 Leaderboard</button></div></div>
 <div class="overlay" id="pre"><div class="modal"><h2 id="preT">Level 1</h2><p id="preG"></p><p style="font-size:12px;margin:6px 0">Pick boosters to start with (optional)</p><div class="boosters" id="preB"></div><button class="primary" id="preGo" style="margin-top:16px">▶ PLAY</button><button class="pill" id="preX" style="display:block;margin:12px auto 0">✕ Back</button></div></div>
-<div class="overlay" id="settings"><div class="modal"><h2>⚙️ Settings</h2><div class="srow"><span>🎵 Music volume</span><input type="range" id="volM" min="0" max="100"></div><div class="srow"><span>🔊 Effects volume</span><input type="range" id="volS" min="0" max="100"></div><div class="srow"><span>📳 Vibration</span><button id="vibB">ON</button></div><div class="srow"><span>❓ How to play</span><button id="howB">Replay</button></div><div class="srow"><span>🎨 Graphics</span><button id="gfxB">Smooth</button></div><div class="srow"><span>🧪 Test mode (all levels open)</span><button id="testB">ON</button></div><div class="srow"><span>📖 Replay tutorial</span><button id="replayB">Play</button></div><div class="srow"><span>🗑️ Reset progress</span><button id="rstB">Reset</button></div><p style="font-size:12px;opacity:.75">Fruit Match Mania v1.0 · PA Gaming Studio<br>Made with ❤️ for fruit lovers</p><button class="pill" id="setX">✕ Close</button></div></div>
+<div class="overlay" id="settings"><div class="modal"><h2>⚙️ Settings</h2><div class="srow"><span>🎵 Music volume</span><input type="range" id="volM" min="0" max="100"></div><div class="srow"><span>🔊 Effects volume</span><input type="range" id="volS" min="0" max="100"></div><div class="srow"><span>📳 Vibration</span><button id="vibB">ON</button></div><div class="srow"><span>❓ How to play</span><button id="howB">Replay</button></div><div class="srow"><span>🎨 Graphics</span><button id="gfxB">Smooth</button></div><div class="srow"><span>🧪 Test mode (all levels open)</span><button id="testB">ON</button></div><div class="srow"><span>📖 Replay tutorial</span><button id="replayB">Play</button></div><div class="srow"><span>☁️ Profile &amp; backup</span><button id="pfB">Open</button></div><div class="srow"><span>🗑️ Reset progress</span><button id="rstB">Reset</button></div><p style="font-size:12px;opacity:.75">Fruit Match Mania v1.0 · PA Gaming Studio<br>Made with ❤️ for fruit lovers</p><button class="pill" id="setX">✕ Close</button></div></div>
 <div class="overlay" id="shop"><div class="modal" style="max-height:92%;overflow:auto"><h2>🛒 Shop</h2><p id="shopCoins"></p><div id="shopList"></div><p id="shopMsg" style="min-height:20px;font-size:13px"></p><button class="pill" id="shopX">✕ Close</button></div></div>
 <div class="overlay" id="adScr"><div class="modal"><div class="stars">📺</div><h2>Sponsored Ad</h2><p id="adTxt"></p><div class="prog" style="margin:10px 0"><i id="adBar"></i></div><button class="pill" id="adClose">✕ Close (no reward)</button></div></div>
 <div class="overlay" id="map" style="padding:0;align-items:stretch"><div class="mapwrap"><div class="maphead"><span>🗺️ Choose Level</span><span><button class="pill" id="mapL" style="padding:8px 12px">📋</button> <button class="pill" id="mapX" style="padding:8px 14px">✕</button></span></div><div class="mapscroll" id="mapScroll"></div></div></div>
-<div class="overlay" id="lvlList" style="padding:0;align-items:stretch"><div class="mapwrap"><div class="maphead"><span>📋 All Levels</span><span><button class="pill" id="listM" style="padding:8px 12px">🗺️</button> <button class="pill" id="listX" style="padding:8px 14px">✕</button></span></div><div class="lleg">🔒 Cage · 🤢 Rotten fruit · 🍯 Honey · 🌱 Seed · 👑 Boss</div><div class="mapscroll" id="listBody" style="padding:4px 12px 24px"></div></div></div><div class="overlay" id="rsConf"><div class="modal"><div class="stars">💔</div><h2>Restart level?</h2><p>You will lose 1 ❤️ life.</p><button class="primary" id="rsYes">Restart (−1 ❤️)</button><button class="pill" id="rsNo" style="display:block;margin:14px auto 0">Keep playing</button></div></div></main><script>(()=>{'use strict';
+<div class="overlay" id="lvlList" style="padding:0;align-items:stretch"><div class="mapwrap"><div class="maphead"><span>📋 All Levels</span><span><button class="pill" id="listM" style="padding:8px 12px">🗺️</button> <button class="pill" id="listX" style="padding:8px 14px">✕</button></span></div><div class="lleg">🔒 Cage · 🤢 Rotten fruit · 🍯 Honey · 🌱 Seed · 👑 Boss</div><div class="mapscroll" id="listBody" style="padding:4px 12px 24px"></div></div></div><div class="overlay" id="rsConf"><div class="modal"><div class="stars">💔</div><h2>Restart level?</h2><p>You will lose 1 ❤️ life.</p><button class="primary" id="rsYes">Restart (−1 ❤️)</button><button class="pill" id="rsNo" style="display:block;margin:14px auto 0">Keep playing</button></div></div><div class="overlay" id="lb"><div class="modal" style="max-height:92%;display:flex;flex-direction:column"><h2>🏆 Leaderboard</h2><p id="lbMe" style="font-size:13px;margin:2px 0 8px"></p><div id="lbList" style="overflow:auto;flex:1;text-align:left;min-height:120px;font-weight:800;font-size:14px;color:#26876b"></div><button class="pill" id="lbPf" style="margin-top:10px">👤 Profile &amp; Backup</button><button class="pill" id="lbX" style="margin-top:10px">✕ Close</button></div></div><div class="overlay" id="pf"><div class="modal" style="max-height:92%;overflow:auto"><h2>👤 Profile &amp; Backup</h2><p style="font-size:13px;margin:2px 0">Your player name</p><b id="pfShown" style="font-size:18px;color:#26876b"></b><div style="display:flex;gap:6px;margin:8px 0 12px"><input id="pfName" maxlength="12" autocomplete="off" placeholder="Custom name (optional)" style="flex:1;min-width:0;border:2px solid #cfe9b5;border-radius:12px;padding:9px 12px;font:800 15px system-ui,sans-serif;color:#26876b;user-select:text;-webkit-user-select:text"><button class="pill" id="pfNameSave" style="padding:9px 14px">Save</button></div><p style="font-size:13px;margin:2px 0">Your backup code</p><div id="pfCode" style="font:900 26px monospace;letter-spacing:2px;color:#26876b;background:#f1fbe4;border-radius:12px;padding:8px;user-select:text;-webkit-user-select:text"></div><div style="font-size:12px;opacity:.8;margin:6px 0">Write this down. Enter it on a new phone to get your progress back. Anyone with this code can open your progress, so keep it private.</div><button class="pill" id="pfCopy">Copy code</button><p style="font-size:13px;margin:14px 0 4px">Restore on a new phone</p><input id="pfRestore" maxlength="9" autocomplete="off" autocapitalize="characters" placeholder="XXXX-XXXX" style="width:100%;text-align:center;letter-spacing:2px;border:2px solid #cfe9b5;border-radius:12px;padding:9px 12px;font:800 15px system-ui,sans-serif;color:#26876b;user-select:text;-webkit-user-select:text"><button class="primary" id="pfRestoreBtn" style="margin:10px auto 0;font-size:15px;padding:10px 16px">Restore progress</button><p id="pfMsg" style="min-height:18px;font-size:13px;margin:10px 0 6px"></p><button class="pill" id="pfX">✕ Close</button></div></div></main><script>(()=>{'use strict';
 const N=8,SUN=6,animals=['🍓','🍊','🍇','🍉','🍋','🍎','☀️','🍯','🌰','🌱'],CHOC=7,SEED=8,SAPL=9,VOID=10;
 let grid=[],vmask=new Array(64).fill(false),grownSet=new Set(),rotNew=new Set(),honeyNew=new Set(),ghost=new Set(),iceHit=false,iceStart=0,tut=-1,fz=[],curSpec={},chocHit=false,sp=[],jelly=[],goal={type:"score"},kinds=6,gen=0,hammer=false,bst={h:0,s:0,m:0,j:0},save={},selected=null,level=1,moves=25,score=0,busy=false,muted=false,startX=0,startY=0,pointerIndex=-1;
 const board=document.getElementById('board'),overlay=document.getElementById('overlay');
@@ -410,7 +410,7 @@ $('daily').onclick=()=>{const y=new Date(Date.now()-864e5).toDateString();save.d
 $('dailyX').onclick=()=>watchAd(()=>{save.coins+=lastDaily;sv();updCoins();$('dailyX').style.display='none';sfx.sunMade();buzz(30);$('introTxt').textContent+='\n🎁 Doubled! +'+lastDaily+' more coins'});
 function confetti(){const E=['🎉','⭐','🍓','🍊','🍇','✨','🍉'];for(let i=0;i<36;i++){const d=document.createElement('div');d.className='conf';d.textContent=E[i%E.length];d.style.left=Math.random()*100+'%';d.style.animationDelay=Math.random()*.8+'s';d.style.fontSize=16+Math.random()*16+'px';overlay.appendChild(d);setTimeout(()=>d.remove(),3600)}}
 function countUp(el,v){let t0=null;const d=Math.min(1300,300+v/4),step=ts=>{t0=t0||ts;const p=Math.min(1,(ts-t0)/d);el.textContent='Score '+Math.round(v*p).toLocaleString();if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
-function finish(win){busy=true;playing=false;win?sfx.win():sfx.lose();const prevBest=save.best||0;save.best=Math.max(prevBest,score);const st=moves>=12?3:moves>=5?2:1,offer=!win&&!(resc.ad&&resc.coin);let gain=0,bonus=0,tr=0,first=false;if(win){first=!(save.stars&&save.stars[level]);save.tries=save.tries||{};tr=save.tries[level]||0;gain=first?(curSpec.boss?(tr?70:100):(tr?25:50)):0;delete save.tries[level];save.coins=(save.coins||0)+gain;updCoins();save.level=Math.max(save.level||1,level+1);save.stars=save.stars||{};save.stars[level]=Math.max(save.stars[level]||0,st);buzz([60,40,60,40,150])}sv();overlay.classList.add('show');overlay.classList.toggle('win',win);
+function finish(win){busy=true;playing=false;win?sfx.win():sfx.lose();const prevBest=save.best||0;save.best=Math.max(prevBest,score);const st=moves>=12?3:moves>=5?2:1,offer=!win&&!(resc.ad&&resc.coin);let gain=0,bonus=0,tr=0,first=false;if(win){first=!(save.stars&&save.stars[level]);save.tries=save.tries||{};tr=save.tries[level]||0;gain=first?(curSpec.boss?(tr?70:100):(tr?25:50)):0;delete save.tries[level];save.coins=(save.coins||0)+gain;updCoins();save.level=Math.max(save.level||1,level+1);save.stars=save.stars||{};save.stars[level]=Math.max(save.stars[level]||0,st);buzz([60,40,60,40,150])}sv();try{window.dispatchEvent(new Event('fmm-progress'))}catch(e){}overlay.classList.add('show');overlay.classList.toggle('win',win);
 $('stars').innerHTML=win?[1,2,3].map(k=>'<span class="st'+(k<=st?'':' off')+'" style="animation-delay:'+(.25+k*.35)+'s">'+(k<=st?'⭐':'☆')+'</span>').join(''):'<span class="st">🐾</span>';
 if(win){[1,2,3].forEach(k=>{if(k<=st&&!muted)setTimeout(()=>{if(overlay.classList.contains('show'))tone(mf(76+k*4),.25,{type:'triangle',vol:.14})},250+k*350)});confetti()}
 $('modalTitle').textContent=win?(curSpec.boss?'👑 BOSS DEFEATED!':'Level Complete!'):'Out of Moves!';countUp($('modalScore'),score);
@@ -522,5 +522,139 @@ window.showRewardedAd=function(){
   A.showRewardVideoAd().catch(function(){note();finish(false)});
  });
 };
+})();
+</script><script>
+/* Online backup code + leaderboard (Firebase Realtime Database REST, no SDK). See FIREBASE_SETUP.txt.
+   Leave DB_URL empty to keep the game fully offline. */
+(function(){
+var DB_URL='https://real-punch-arena-default-rtdb.firebaseio.com';   /* e.g. 'https://your-project-default-rtdb.firebaseio.com' */
+var ROOT='/fmm';
+var ALPHA='ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+var $=function(i){return document.getElementById(i)};
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}return null}
+function newCode(){var a=new Uint8Array(8),s='';crypto.getRandomValues(a);for(var i=0;i<8;i++)s+=ALPHA[a[i]%32];return s.slice(0,4)+'-'+s.slice(4)}
+var code=ls('fmm_code');if(!code){code=newCode();ls('fmm_code',code)}   /* secret: restores progress */
+var pid=ls('fmm_pid');if(!pid){pid=newCode();ls('fmm_pid',pid)}          /* public: leaderboard id */
+function clean(s){return String(s||'').replace(/[<>&"'\/\\.#$\[\]]/g,'').trim().slice(0,12)}
+function display(){return clean(ls('fmm_name'))||('Player-'+pid.slice(0,4))}
+function online(){return !!DB_URL}
+function url(path,q){return DB_URL.replace(/\/$/,'')+ROOT+path+'.json'+(q||'')}
+function db(path,method,body,q){
+ return fetch(url(path,q),{method:method||'GET',body:body===undefined?undefined:JSON.stringify(body)})
+  .then(function(r){if(!r.ok)throw new Error('HTTP '+r.status);return r.json()});
+}
+function local(){
+ var raw=ls('fmm')||'',s={};try{s=JSON.parse(raw||'{}')||{}}catch(e){}
+ var lvl=Math.max(0,(s.level||1)-1),st=0,o=s.stars||{};
+ for(var k in o)st+=(o[k]|0);
+ return {raw:raw,level:lvl,stars:st,points:st*1000+lvl};
+}
+var syncing=false,lastPushed='',lastSent='';
+async function submitScore(L,force){
+ if(!online()||L.points<=0)return;
+ var key=L.points+'|'+display();
+ if(!force&&key===lastSent)return;
+ try{
+  await db('/scores/'+pid,'PUT',{name:display(),points:L.points,level:L.level,stars:L.stars,ts:Date.now()});
+  lastSent=key;
+ }catch(e){}
+}
+async function sync(force){
+ if(!online()||syncing)return;
+ var L=local();
+ if(L.points<=0)return;
+ if(!force&&L.raw===lastPushed){await submitScore(L,false);return}
+ syncing=true;
+ try{
+  var rp=await db('/players/'+code+'/pts');
+  if(rp==null||rp<=L.points){
+   await db('/players/'+code,'PUT',{data:L.raw,pts:L.points,name:clean(ls('fmm_name')),pid:pid,ts:Date.now()});
+   lastPushed=L.raw;
+  }
+ }catch(e){}
+ syncing=false;
+ await submitScore(L,!!force);
+}
+/* ---------- leaderboard ---------- */
+function row(rank,d,mine){
+ var r=document.createElement('div');
+ r.style.cssText='display:flex;gap:8px;align-items:center;padding:7px 8px;border-radius:12px;margin-bottom:4px;'+(mine?'background:#fff3b0;':rank%2?'background:#f1fbe4;':'');
+ var a=document.createElement('span');a.style.cssText='width:34px;text-align:center';
+ a.textContent=rank===1?'🥇':rank===2?'🥈':rank===3?'🥉':'#'+rank;
+ var b=document.createElement('span');b.style.cssText='flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap';
+ b.textContent=clean(d.name)||'Player';
+ var c=document.createElement('span');c.style.cssText='font-size:12px;white-space:nowrap';
+ c.textContent='⭐'+(d.stars|0)+' · Lv '+(d.level|0);
+ r.appendChild(a);r.appendChild(b);r.appendChild(c);return r;
+}
+async function loadBoard(){
+ var box=$('lbList'),me=$('lbMe');
+ box.textContent='';me.textContent='';
+ if(!online()){box.textContent='Online leaderboard is not set up yet.';return}
+ box.textContent='Loading…';
+ try{
+  await sync(false);
+  var o=(await db('/scores','GET',undefined,'?orderBy=%22points%22&limitToLast=50'))||{};
+  var rows=Object.keys(o).map(function(k){var v=o[k];v.id=k;return v}).sort(function(a,b){return (b.points-a.points)||((a.ts||0)-(b.ts||0))});
+  box.textContent='';
+  var mine=0;
+  rows.forEach(function(d,i){var m=d.id===pid;if(m)mine=i+1;box.appendChild(row(i+1,d,m))});
+  if(!rows.length)box.textContent='No scores yet. Be the first!';
+  var L=local();
+  if(mine)me.textContent='Your rank: #'+mine+' · ⭐'+L.stars+' · Level '+L.level;
+  else if(L.points>0)me.textContent='Not in the top 50 yet · ⭐'+L.stars+' · Level '+L.level;
+  else me.textContent='Win a level to join the leaderboard!';
+ }catch(e){box.textContent='Could not load scores. Check your internet.'}
+}
+/* ---------- profile & backup ---------- */
+var armed=null;
+function msg(t){$('pfMsg').textContent=t}
+function refreshProfile(){
+ $('pfShown').textContent=display();
+ $('pfCode').textContent=code;
+ $('pfName').value=clean(ls('fmm_name'));
+ $('pfRestore').value='';armed=null;
+}
+async function restore(){
+ if(!online()){msg('Online backup is not set up yet.');return}
+ var raw=$('pfRestore').value.toUpperCase().replace(/[^A-Z2-9]/g,'');
+ if(raw.length!==8){msg('Code looks like K7M2-9QXA');return}
+ var c=raw.slice(0,4)+'-'+raw.slice(4);
+ if(c===code){msg('That is already this phone\u2019s code.');return}
+ msg('Restoring…');
+ try{
+  var rec=await db('/players/'+c);
+  if(!rec||!rec.data){msg('Code not found.');return}
+  try{var t=JSON.parse(rec.data);if(!t||typeof t!=='object')throw 0}catch(e){msg('That backup looks damaged.');return}
+  var L=local();
+  if(L.points>(rec.pts||0)&&armed!==c){armed=c;msg('This phone has MORE progress than that backup. Tap Restore again to replace it anyway.');return}
+  ls('fmm',rec.data);ls('fmm_code',c);
+  if(rec.pid)ls('fmm_pid',rec.pid);
+  if(rec.name)ls('fmm_name',rec.name);
+  msg('Restored! Reloading…');
+  setTimeout(function(){location.reload()},50);
+ }catch(e){msg('Could not connect. Check your internet.')}
+}
+/* ---------- wiring ---------- */
+function openBoard(){$('lb').classList.add('show');loadBoard()}
+function openProfile(){refreshProfile();msg('');$('pf').classList.add('show')}
+['lbB1','lbB2'].forEach(function(id){var b=$(id);if(b)b.onclick=openBoard});
+$('lbX').onclick=function(){$('lb').classList.remove('show')};
+$('lbPf').onclick=openProfile;
+var pb=$('pfB');if(pb)pb.onclick=openProfile;
+$('pfX').onclick=function(){$('pf').classList.remove('show')};
+$('pfNameSave').onclick=function(){
+ ls('fmm_name',clean($('pfName').value));
+ refreshProfile();msg('Name saved.');
+ if(online())sync(true);
+};
+$('pfCopy').onclick=async function(){try{await navigator.clipboard.writeText(code);msg('Code copied.')}catch(e){msg('Could not copy. Please write it down.')}};
+$('pfRestoreBtn').onclick=restore;
+$('pfRestore').oninput=function(){armed=null};
+var tm=null;
+window.addEventListener('fmm-progress',function(){clearTimeout(tm);tm=setTimeout(function(){sync(false)},2500)});
+document.addEventListener('visibilitychange',function(){if(document.hidden)sync(false)});
+setInterval(function(){sync(false)},60000);
+setTimeout(function(){sync(false)},5000);
 })();
 </script></body></html>
