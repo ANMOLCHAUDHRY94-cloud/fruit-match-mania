@@ -53,6 +53,15 @@ jobs:
           sed -i 's#<application#<uses-permission android:name="com.google.android.gms.permission.AD_ID" />\n    <application#' app/src/main/AndroidManifest.xml
           grep -n "AD_ID" app/src/main/AndroidManifest.xml
 
+      - name: Add AdMob App ID
+        working-directory: android
+        run: |
+          sed -i 's#</application>#    <meta-data android:name="com.google.android.gms.ads.APPLICATION_ID" android:value="ca-app-pub-8123574365675777~1178813624"/>\n    </application>#' app/src/main/AndroidManifest.xml
+          grep -n "APPLICATION_ID" app/src/main/AndroidManifest.xml
+
+      - name: Apply app icon
+        run: cp -r android-res/. android/app/src/main/res/
+
       - name: Sync Capacitor
         run: npx cap sync android
 
